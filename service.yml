@@ -12,8 +12,8 @@ env:
 
 options:
 - version: '6'
-  tag: 6-r17
-  digest: sha256:cbffb8768d1758fb03aca0934fa3b1be471d5e10f86b2e1e0c347f10441f29c3
+  tag: 6-r18
+  digest: sha256:7f658a4d62154bf7ea49684c47ba463cc5c2172304841a9359c1f8211b1b7366
   default: true
 endpoints:
 - name: adminer
